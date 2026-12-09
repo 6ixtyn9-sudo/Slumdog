@@ -3029,7 +3029,7 @@
           },
           "history_feature_contract": "price-free-incremental-valid-history",
           "history_input_bytes": {
-            "/home/runner/work/Slumdog/Slumdog/data/reports/history_american_football.jsonl.gz": 447130
+            "/home/runner/work/Slumdog/Slumdog/data/reports/history_american_football.jsonl.gz": 447187
           },
           "history_input_format": {
             "/home/runner/work/Slumdog/Slumdog/data/reports/history_american_football.jsonl.gz": "jsonl.gz"
@@ -3038,7 +3038,7 @@
             "/home/runner/work/Slumdog/Slumdog/data/reports/history_american_football.jsonl.gz"
           ],
           "history_input_sha256": {
-            "/home/runner/work/Slumdog/Slumdog/data/reports/history_american_football.jsonl.gz": "7d38eba6a421cd796158cba8148e5f709c1a9467337403c07c3ba41aa1c10867"
+            "/home/runner/work/Slumdog/Slumdog/data/reports/history_american_football.jsonl.gz": "9c7c3b467f020d321ee94b72c878c2baadea65acdf0cc6900085af14d2c3ce1f"
           },
           "history_max_interim_bytes": 268435456,
           "history_schema_invalid": 6,
@@ -3073,7 +3073,7 @@
           },
           "history_feature_contract": "price-free-incremental-valid-history",
           "history_input_bytes": {
-            "/home/runner/work/Slumdog/Slumdog/data/reports/history_baseball.jsonl.gz": 1182569
+            "/home/runner/work/Slumdog/Slumdog/data/reports/history_baseball.jsonl.gz": 1182617
           },
           "history_input_format": {
             "/home/runner/work/Slumdog/Slumdog/data/reports/history_baseball.jsonl.gz": "jsonl.gz"
@@ -3082,7 +3082,7 @@
             "/home/runner/work/Slumdog/Slumdog/data/reports/history_baseball.jsonl.gz"
           ],
           "history_input_sha256": {
-            "/home/runner/work/Slumdog/Slumdog/data/reports/history_baseball.jsonl.gz": "3cd0a0de212121c22601118156fcc52c054bd21763c7d3bb9084865501b49635"
+            "/home/runner/work/Slumdog/Slumdog/data/reports/history_baseball.jsonl.gz": "6a5d7782d4239f3c087aa43acd64cb2311a16edd3c2f3f7f55336f6541ae4aff"
           },
           "history_max_interim_bytes": 268435456,
           "history_schema_invalid": 0,
@@ -3117,7 +3117,7 @@
           },
           "history_feature_contract": "price-free-incremental-valid-history",
           "history_input_bytes": {
-            "/home/runner/work/Slumdog/Slumdog/data/reports/history_basketball.jsonl.gz": 7888613
+            "/home/runner/work/Slumdog/Slumdog/data/reports/history_basketball.jsonl.gz": 7888663
           },
           "history_input_format": {
             "/home/runner/work/Slumdog/Slumdog/data/reports/history_basketball.jsonl.gz": "jsonl.gz"
@@ -3126,7 +3126,7 @@
             "/home/runner/work/Slumdog/Slumdog/data/reports/history_basketball.jsonl.gz"
           ],
           "history_input_sha256": {
-            "/home/runner/work/Slumdog/Slumdog/data/reports/history_basketball.jsonl.gz": "21c66c97be316843a841257dbcd73cae88c7c52134b98f29de74c884d632822b"
+            "/home/runner/work/Slumdog/Slumdog/data/reports/history_basketball.jsonl.gz": "495121b609819186654ea9685c21d915b15b3dcb1d61e97afc41e8bb85af163a"
           },
           "history_max_interim_bytes": 268435456,
           "history_schema_invalid": 0,
@@ -3160,7 +3160,7 @@
           },
           "history_feature_contract": "price-free-incremental-valid-history",
           "history_input_bytes": {
-            "/home/runner/work/Slumdog/Slumdog/data/reports/history_cricket.jsonl.gz": 309434
+            "/home/runner/work/Slumdog/Slumdog/data/reports/history_cricket.jsonl.gz": 309481
           },
           "history_input_format": {
             "/home/runner/work/Slumdog/Slumdog/data/reports/history_cricket.jsonl.gz": "jsonl.gz"
@@ -3169,7 +3169,7 @@
             "/home/runner/work/Slumdog/Slumdog/data/reports/history_cricket.jsonl.gz"
           ],
           "history_input_sha256": {
-            "/home/runner/work/Slumdog/Slumdog/data/reports/history_cricket.jsonl.gz": "965f54deb2e9f24aae3ad792a257fb49cdd237a6e92f3ac92d8db9709963c388"
+            "/home/runner/work/Slumdog/Slumdog/data/reports/history_cricket.jsonl.gz": "05b5f3da41726a6b709c500e77bd500db4f2b5d08adbbcced205a8a0b45f63b8"
           },
           "history_max_interim_bytes": 268435456,
           "history_schema_invalid": 0,
@@ -3208,7 +3208,7 @@
           },
           "history_feature_contract": "price-free-incremental-valid-history",
           "history_input_bytes": {
-            "/home/runner/work/Slumdog/Slumdog/data/reports/history_football.jsonl.gz": 37153420
+            "/home/runner/work/Slumdog/Slumdog/data/reports/history_football.jsonl.gz": 37153468
           },
           "history_input_format": {
             "/home/runner/work/Slumdog/Slumdog/data/reports/history_football.jsonl.gz": "jsonl.gz"
@@ -3217,7 +3217,7 @@
             "/home/runner/work/Slumdog/Slumdog/data/reports/history_football.jsonl.gz"
           ],
           "history_input_sha256": {
-            "/home/runner/work/Slumdog/Slumdog/data/reports/history_football.jsonl.gz": "a806d19871d76808dd8431ca4ca55e99de2acd5ea48a7e328a24f5cd904185a3"
+            "/home/runner/work/Slumdog/Slumdog/data/reports/history_football.jsonl.gz": "9f580bb5086071e620f9bea7fdc7b9372428bd6ea3ab0d4fafa53043918b5050"
           },
           "history_max_interim_bytes": 268435456,
           "history_schema_invalid": 0,
@@ -3249,7 +3249,7 @@
           "history_excluded_counts": {},
           "history_feature_contract": "price-free-incremental-valid-history",
           "history_input_bytes": {
-            "/home/runner/work/Slumdog/Slumdog/data/reports/history_handball.jsonl.gz": 2386627
+            "/home/runner/work/Slumdog/Slumdog/data/reports/history_handball.jsonl.gz": 2386675
           },
           "history_input_format": {
             "/home/runner/work/Slumdog/Slumdog/data/reports/history_handball.jsonl.gz": "jsonl.gz"
@@ -3258,7 +3258,7 @@
             "/home/runner/work/Slumdog/Slumdog/data/reports/history_handball.jsonl.gz"
           ],
           "history_input_sha256": {
-            "/home/runner/work/Slumdog/Slumdog/data/reports/history_handball.jsonl.gz": "44c0c07279e112bf718ea1c9cc423ef99508ebb5c59762c30fec6ffefb7ce4a5"
+            "/home/runner/work/Slumdog/Slumdog/data/reports/history_handball.jsonl.gz": "ce7f572a778a5fb673b07d078b43bfdeb3b1db4a2457969aabd1d7fe8f754671"
           },
           "history_max_interim_bytes": 268435456,
           "history_schema_invalid": 0,
@@ -3292,7 +3292,7 @@
           },
           "history_feature_contract": "price-free-incremental-valid-history",
           "history_input_bytes": {
-            "/home/runner/work/Slumdog/Slumdog/data/reports/history_hockey.jsonl.gz": 3437923
+            "/home/runner/work/Slumdog/Slumdog/data/reports/history_hockey.jsonl.gz": 3437969
           },
           "history_input_format": {
             "/home/runner/work/Slumdog/Slumdog/data/reports/history_hockey.jsonl.gz": "jsonl.gz"
@@ -3301,7 +3301,7 @@
             "/home/runner/work/Slumdog/Slumdog/data/reports/history_hockey.jsonl.gz"
           ],
           "history_input_sha256": {
-            "/home/runner/work/Slumdog/Slumdog/data/reports/history_hockey.jsonl.gz": "2f37ff8bf82b0eb9ce51a29fc72b1e62341312841458ae2a91cf1045ddfa75ef"
+            "/home/runner/work/Slumdog/Slumdog/data/reports/history_hockey.jsonl.gz": "f357916280f62d5fa75c7ecb9e9402ba3a0a84141e17232e117331aa06db1136"
           },
           "history_max_interim_bytes": 268435456,
           "history_schema_invalid": 0,
@@ -3336,7 +3336,7 @@
           },
           "history_feature_contract": "price-free-incremental-valid-history",
           "history_input_bytes": {
-            "/home/runner/work/Slumdog/Slumdog/data/reports/history_mma.jsonl.gz": 62261
+            "/home/runner/work/Slumdog/Slumdog/data/reports/history_mma.jsonl.gz": 62304
           },
           "history_input_format": {
             "/home/runner/work/Slumdog/Slumdog/data/reports/history_mma.jsonl.gz": "jsonl.gz"
@@ -3345,7 +3345,7 @@
             "/home/runner/work/Slumdog/Slumdog/data/reports/history_mma.jsonl.gz"
           ],
           "history_input_sha256": {
-            "/home/runner/work/Slumdog/Slumdog/data/reports/history_mma.jsonl.gz": "3fdd42b0c0cd5bd64862383fe1ae7ac4061bcf5e8b122ba0dacda3ff3a63a297"
+            "/home/runner/work/Slumdog/Slumdog/data/reports/history_mma.jsonl.gz": "8823a13f7cd1a01880cc5b29c25b79608ed0e860c5f91747debe3b8613f4e584"
           },
           "history_max_interim_bytes": 268435456,
           "history_schema_invalid": 0,
@@ -3380,7 +3380,7 @@
           },
           "history_feature_contract": "price-free-incremental-valid-history",
           "history_input_bytes": {
-            "/home/runner/work/Slumdog/Slumdog/data/reports/history_rugby.jsonl.gz": 542376
+            "/home/runner/work/Slumdog/Slumdog/data/reports/history_rugby.jsonl.gz": 542421
           },
           "history_input_format": {
             "/home/runner/work/Slumdog/Slumdog/data/reports/history_rugby.jsonl.gz": "jsonl.gz"
@@ -3389,7 +3389,7 @@
             "/home/runner/work/Slumdog/Slumdog/data/reports/history_rugby.jsonl.gz"
           ],
           "history_input_sha256": {
-            "/home/runner/work/Slumdog/Slumdog/data/reports/history_rugby.jsonl.gz": "6a976c1a03c043f87f89b02bf66ac757b520da7cf722b9493b42b3f4f1e9e900"
+            "/home/runner/work/Slumdog/Slumdog/data/reports/history_rugby.jsonl.gz": "3cf49e6db59ddf37873fcb15561eb312b4e49c624935227142f9a28f9ff5f806"
           },
           "history_max_interim_bytes": 268435456,
           "history_schema_invalid": 0,
@@ -3423,7 +3423,7 @@
           },
           "history_feature_contract": "price-free-incremental-valid-history",
           "history_input_bytes": {
-            "/home/runner/work/Slumdog/Slumdog/data/reports/history_tennis.jsonl.gz": 2122257
+            "/home/runner/work/Slumdog/Slumdog/data/reports/history_tennis.jsonl.gz": 2122303
           },
           "history_input_format": {
             "/home/runner/work/Slumdog/Slumdog/data/reports/history_tennis.jsonl.gz": "jsonl.gz"
@@ -3432,7 +3432,7 @@
             "/home/runner/work/Slumdog/Slumdog/data/reports/history_tennis.jsonl.gz"
           ],
           "history_input_sha256": {
-            "/home/runner/work/Slumdog/Slumdog/data/reports/history_tennis.jsonl.gz": "d87f2aba6c6cb442cd826355744c0d8994634141667cff429629ee570d96a239"
+            "/home/runner/work/Slumdog/Slumdog/data/reports/history_tennis.jsonl.gz": "4dcd7de4c3e97e8c80b1ec383a50248ca56316e787300838d4c2eba9a19c6de2"
           },
           "history_max_interim_bytes": 268435456,
           "history_schema_invalid": 0,
@@ -3466,7 +3466,7 @@
           },
           "history_feature_contract": "price-free-incremental-valid-history",
           "history_input_bytes": {
-            "/home/runner/work/Slumdog/Slumdog/data/reports/history_volleyball.jsonl.gz": 2418345
+            "/home/runner/work/Slumdog/Slumdog/data/reports/history_volleyball.jsonl.gz": 2418395
           },
           "history_input_format": {
             "/home/runner/work/Slumdog/Slumdog/data/reports/history_volleyball.jsonl.gz": "jsonl.gz"
@@ -3475,7 +3475,7 @@
             "/home/runner/work/Slumdog/Slumdog/data/reports/history_volleyball.jsonl.gz"
           ],
           "history_input_sha256": {
-            "/home/runner/work/Slumdog/Slumdog/data/reports/history_volleyball.jsonl.gz": "f4a5bc395914bd1a7142c3560d7b05c738bc1d214bb32e83bd449a420bbf7b12"
+            "/home/runner/work/Slumdog/Slumdog/data/reports/history_volleyball.jsonl.gz": "f258cf01ddbb3701d59f3d7308b9ae904489721bf546a1f584ef069962da3df2"
           },
           "history_max_interim_bytes": 268435456,
           "history_schema_invalid": 0,
